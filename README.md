@@ -7,7 +7,7 @@
   <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio placeholder" /></a>
 </div>
 
-## ## About Me
+About Me
 
 I'm **Abdul Akbar**, a Software Engineer and Full-Stack Web Developer pursuing a **Bachelor of Science in Software Engineering (BSSE)** at **CECOS University, Pakistan**, with an expected graduation in **2027**.
 
