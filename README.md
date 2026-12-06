@@ -73,27 +73,26 @@ A clothing e-commerce application with a responsive storefront and an administra
 
 ### 02 · Healthcare Management System
 
-A database-driven system for organizing healthcare workflows and related records.
+- Engineered a relational database-driven healthcare management platform to streamline patient, physician, and hospital staff operations.
+- Developed appointment scheduling and booking workflows with structured data management.
+- Implemented patient record management, enabling secure access to medical histories, laboratory reports, and diagnostic results.
+- Designed and managed relational database schemas for patients, doctors, appointments, billing, and medical records.
+- Implemented data relationships, query operations, and CRUD functionality to maintain data consistency and integrity.
 
-- Modeled patient and doctor information using relational database design.
-- Developed appointment booking and scheduling functionality.
-- Supported access to patient medical histories and laboratory reports.
-- Included diagnostic records and billing management.
-
-**Focus:** Database management · Relational database design · SQL
+**Focus:** Database Design SQL Relational Database CRUD Operations Data Integrity DBMS
 
 [View project repository](YOUR_HEALTHCARE_PROJECT_REPOSITORY_URL)
 
 ### 03 · RIWAAYAT — Wedding Hall Booking & Event Planning
 
-A venue discovery, booking, and collaborative event-planning platform designed around event requirements and budget.
+- Engineered a full-stack web application for venue discovery, wedding hall reservations, and collaborative event planning.
+- Developed venue browsing, availability validation, and booking management functionalities.
+- Implemented modular event package management for catering, decoration, photography, and additional wedding services.
+- Designed budget-driven recommendation logic to suggest suitable venues and service packages based on user requirements.
+- Developed event budget calculation and package comparison features to support cost-effective decision-making.
+- Implemented role-based access and collaborative planning workflows for customers, venue managers, and family members.
 
-- Implemented venue discovery and availability checking.
-- Designed online booking functionality.
-- Included event packages for catering, photography, and decoration.
-- Developed budget-based recommendations for venues and event services.
-
-**Focus:** Full-stack web development · Database management · Web technologies
+**Focus:** Full-Stack Development React Node.js Express.js TypeScript PostgreSQL Prisma ORM REST API Role-Based Access Control Docker
 
 [View project repository](YOUR_RIWAAYAT_REPOSITORY_URL)
 
