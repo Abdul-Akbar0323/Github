@@ -7,20 +7,23 @@
   <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio placeholder" /></a>
 </div>
 
-## About Me
+## ## About Me
 
-I’m **Abdul Akbar**, a Software Engineer and Full-Stack Web Developer pursuing a **Bachelor of Science in Software Engineering (BSSE)** at **CECOS University, Pakistan**, with expected graduation in **2027**.
+I'm **Abdul Akbar**, a Software Engineer and Full-Stack Web Developer pursuing a **Bachelor of Science in Software Engineering (BSSE)** at **CECOS University, Pakistan**, with an expected graduation in **2027**.
 
-I build practical web applications across the stack—from responsive, user-friendly interfaces to RESTful APIs and relational database integrations. My project work includes secure authentication and role-based access control, database design, and containerized development with Docker. I value clear architecture, maintainable code, and software that addresses real user and business needs.
+I specialize in developing end-to-end web applications, building responsive frontend interfaces, engineering backend services, and integrating relational databases. My development experience includes designing RESTful APIs, implementing secure authentication and Role-Based Access Control (RBAC), managing structured data with PostgreSQL and Prisma ORM, and containerizing applications using Docker.
 
-> **I build scalable, secure, and user-centered software solutions through modern full-stack technologies.**
+I focus on writing clean, maintainable, and efficient code while applying software engineering principles to build reliable, scalable, and user-centric applications.
 
-- **Focus:** Full-stack web application development
-- **Backend:** RESTful API design, authentication, and access control
-- **Data:** Relational database design, integration, and management
-- **Delivery:** Responsive interfaces and Docker-based containerization
-- **Education:** BS Software Engineering, CECOS University — expected 2027
+> **Engineering modern software solutions through clean architecture, secure development practices, and scalable full-stack technologies.**
 
+- **Software Development:** Full-Stack Web Application Engineering
+- **Frontend Engineering:** React.js, JavaScript, HTML5, CSS3, Tailwind CSS
+- **Backend Engineering:** Node.js, Express.js, RESTful API Development
+- **Database Engineering:** PostgreSQL, MySQL, Prisma ORM, Relational Database Design
+- **Security:** Authentication, Authorization, Role-Based Access Control (RBAC)
+- **DevOps & Tools:** Git, GitHub, Docker, Docker Compose
+- **Academic Background:** BS Software Engineering — CECOS University, Expected 2027
 ## Technical Expertise
 
 ### Frontend
