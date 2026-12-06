@@ -18,13 +18,6 @@ I focus on writing clean, maintainable, and efficient code while applying softwa
 
 > **Engineering modern software solutions through clean architecture, secure development practices, and scalable full-stack technologies.**
 
-- **Software Development:** Full-Stack Web Application Engineering
-- **Frontend Engineering:** React.js, JavaScript, HTML5, CSS3, Tailwind CSS
-- **Backend Engineering:** Node.js, Express.js, RESTful API Development
-- **Database Engineering:** PostgreSQL, MySQL, Prisma ORM, Relational Database Design
-- **Security:** Authentication, Authorization, Role-Based Access Control (RBAC)
-- **DevOps & Tools:** Git, GitHub, Docker, Docker Compose
-- **Academic Background:** BS Software Engineering — CECOS University, Expected 2027
 ## Technical Expertise
 
 ### Frontend
