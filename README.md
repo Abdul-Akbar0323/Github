@@ -6,8 +6,6 @@
   <a href="mailto:abdulakbar0323@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abdul Akbar" /></a>
   <a href="https://www.linkedin.com/in/REPLACE_WITH_YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Abdul Akbar on LinkedIn" /></a>
   <a href="https://REPLACE_WITH_YOUR_SITE.com"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abdul Akbar's portfolio website" /></a>
-
-  <br /><br />
 </div>
 
 ## About Me
