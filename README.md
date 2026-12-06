@@ -8,8 +8,6 @@
   <a href="https://REPLACE_WITH_YOUR_SITE.com"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abdul Akbar's portfolio website" /></a>
 
   <br /><br />
-
-  <sub>BS Software Engineering · CECOS University · Expected 2027</sub>
 </div>
 
 ## About Me
