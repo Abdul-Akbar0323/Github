@@ -2,7 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:0B1220,50:123B63,100:06B6D4&text=ABDUL%20AKBAR&fontColor=FFFFFF&fontSize=54&fontAlignY=43&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20WEB%20DEVELOPER&descSize=17&descAlignY=68&descColor=CFE8F3" alt="Abdul Akbar — Software Engineer and Full-Stack Web Developer" width="100%" />
 
   <a href="mailto:abdulakbar0323@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abdul Akbar" /></a>
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/badge/GitHub-Profile-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile placeholder" /></a>
+
   <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn placeholder" /></a>
   <a href="YOUR_PORTFOLIO_URL"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio placeholder" /></a>
 </div>
