@@ -1,13 +1,17 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:0B1220,50:123B63,100:06B6D4&text=ABDUL%20AKBAR&fontColor=FFFFFF&fontSize=54&fontAlignY=43&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20WEB%20DEVELOPER&descSize=17&descAlignY=68&descColor=CFE8F3" alt="Abdul Akbar, Software Engineer and Full-Stack Web Developer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:0B1220,50:123B63,100:06B6D4&text=ABDUL%20AKBAR&fontColor=FFFFFF&fontSize=54&fontAlignY=43&desc=FULL-STACK%20DEVELOPER%20%7C%20REACT%20%7C%20NODE.JS%20%7C%20PYTHON&descSize=17&descAlignY=68&descColor=CFE8F3" alt="Abdul Akbar, Full-Stack Developer working with React, Node.js and Python" width="100%" />
 
   <br /><br />
 
-  <a href="mailto:abdulakbar0323@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abdul Akbar" /></a>
-  <a href="https://www.linkedin.com/in/REPLACE_WITH_YOUR_HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Abdul Akbar on LinkedIn" /></a>
-  <a href="https://REPLACE_WITH_YOUR_SITE.com"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abdul Akbar's portfolio website" /></a>
-</div>
+  <p>
+    I build fast, accessible web apps from database to UI.<br />
+    Currently open to remote and full-time opportunities.
+  </p>
 
+  <a href="mailto:abdulakbar0323@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abdul Akbar" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-REAL-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Abdul Akbar on LinkedIn" /></a>
+  <a href="https://YOUR-REAL-SITE.com"><img src="https://img.shields.io/badge/Portfolio-Visit-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Abdul Akbar's portfolio website" /></a>
+</div>
 ## About Me
 
 
