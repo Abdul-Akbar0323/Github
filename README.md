@@ -79,7 +79,7 @@ A clothing e-commerce application with a responsive storefront and an administra
 - Designed and managed relational database schemas for patients, doctors, appointments, billing, and medical records.
 - Implemented data relationships, query operations, and CRUD functionality to maintain data consistency and integrity.
 
-**Focus:** Database Design SQL Relational Database CRUD Operations Data Integrity DBMS
+**Focus:** Database Design · SQL Relational Database · CRUD Operations · Data Integrity DBMS
 
 [View project repository](YOUR_HEALTHCARE_PROJECT_REPOSITORY_URL)
 
@@ -92,7 +92,7 @@ A clothing e-commerce application with a responsive storefront and an administra
 - Developed event budget calculation and package comparison features to support cost-effective decision-making.
 - Implemented role-based access and collaborative planning workflows for customers, venue managers, and family members.
 
-**Focus:** Full-Stack Development React Node.js Express.js TypeScript PostgreSQL Prisma ORM REST API Role-Based Access Control Docker
+**Focus:** Full-Stack Development · React · Node.js · Express.js · TypeScript · PostgreSQL · Prisma ORM · REST API · Role-Based Access Control Docker
 
 [View project repository](YOUR_RIWAAYAT_REPOSITORY_URL)
 
