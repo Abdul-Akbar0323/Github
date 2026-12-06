@@ -108,7 +108,6 @@ A venue discovery, booking, and collaborative event-planning platform designed a
 I’m open to connecting about software engineering, full-stack development, and opportunities to build useful products.
 
 - **Email:** [abdulakbar0323@gmail.com](mailto:abdulakbar0323@gmail.com)
-- **Phone:** [+92 331 7996630](tel:+923317996630)
 - **LinkedIn:** [Add your LinkedIn profile](YOUR_LINKEDIN_URL)
 - **Portfolio:** [Add your portfolio website](YOUR_PORTFOLIO_URL)
 - **GitHub:** [YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
